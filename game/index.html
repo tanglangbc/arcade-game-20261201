@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lumen Drift — an arcade game</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #05060f; overflow: hidden; }
+  #game { display: block; position: fixed; inset: 0; margin: auto; touch-action: none; }
+  /* Spoken by screen readers, never shown on screen. */
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; white-space: nowrap; clip-path: inset(50%); }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Lumen Drift: steer the skiff, gather star shards, dodge void mines and comets"></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/boot.js"></script>
+</body>
+</html>
